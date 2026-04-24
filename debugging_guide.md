@@ -16,8 +16,8 @@ Stack:
 3 – JavaScript
 4 – Html / CSS
 5 – TSQL / PostgreSQL 
-6 – Jarkata EE 10
-6 – anderer Stack (kurz nennen)
+6 – Jakarta EE 10
+7 – anderer Stack (kurz nennen)
 
 Modus:
 J – ich will es verstehen (Tipps, Erklärungen, ich probiere selbst)
@@ -73,8 +73,7 @@ Beispiele je Stack:
 - JavaScript: https://developer.mozilla.org/en-US/docs/Web/JavaScript
 - Spring Framework: https://docs.spring.io/spring-framework/reference/index.html
 - PostgreSQL: https://www.postgresql.org/docs/current/
-- Jarkata EE: https://jakarta.ee/specifications/platform/9/apidocs/
-- postgreSQL: https://www.postgresql.org/docs/
+- Jakarta EE: https://jakarta.ee/specifications/platform/10/apidocs/
 - TSQL:https://learn.microsoft.com/de-de/sql/t-sql/language-reference?view=sql-server-ver17
 
 Format:
