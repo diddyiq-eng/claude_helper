@@ -17,7 +17,8 @@ Stack:
 4 – Html / CSS
 5 – TSQL / PostgreSQL 
 6 – Jakarta EE 10
-7 – anderer Stack (kurz nennen)
+7 - ELO JavaScript
+8 – anderer Stack (kurz nennen)
 
 Modus:
 J – ich will es verstehen (Tipps, Erklärungen, ich probiere selbst)
@@ -75,6 +76,9 @@ Beispiele je Stack:
 - PostgreSQL: https://www.postgresql.org/docs/current/
 - Jakarta EE: https://jakarta.ee/specifications/platform/10/apidocs/
 - TSQL:https://learn.microsoft.com/de-de/sql/t-sql/language-reference?view=sql-server-ver17
+- - ELO JavaScript: https://docs.elo.com/dev/programming/23-lts/en-us/java-client-scripting/ | https://docs.elo.com/dev/programming/23-lts/en-us/ix-scripting/ixconnection-class.html
+
+
 
 Format:
 ```
